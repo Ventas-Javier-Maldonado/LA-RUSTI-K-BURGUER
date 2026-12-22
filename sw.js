@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "rustik-food-v2";
+const CACHE_NAME = "rustik-food-burguer-v3";
 
 const FILES_TO_CACHE = [
   "./",
@@ -56,7 +56,7 @@ self.addEventListener("activate", event => {
       await Promise.all(
         cacheNames
           .filter(name =>
-            name.startsWith("rustik-food-") &&
+            name.startsWith("rustik-food-burguer-") &&
             name !== CACHE_NAME
           )
           .map(name => caches.delete(name))
